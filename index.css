@@ -85,9 +85,14 @@
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.25rem;
-  transition: transform 0.25s, border-color 0.25s;
+  transition:
+    transform 0.25s,
+    border-color 0.25s;
 }
-
+#definitions .info-card {
+  border-top-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
 .info-card:hover {
   transform: translateY(-5px);
   border-color: var(--secondary);
