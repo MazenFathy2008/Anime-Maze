@@ -85,7 +85,7 @@ a {
 
 .logo {
   font-size: 1.6rem;
-  font-family:  fantasy;
+  font-family: fantasy;
   font-weight: 800;
   letter-spacing: 1px;
 }
@@ -102,18 +102,24 @@ a {
 .main-nav a {
   display: inline-block;
   padding: 0.5rem 1rem;
-  border-radius: 999px;
+  border-radius: 10px;
   color: var(--text-muted);
   font-weight: 600;
-  transition:
-    background 0.25s,
-    color 0.25s;
+  transition:0.25s
 }
 
-.main-nav a:hover,
+.main-nav a:hover:not(.active){
+  opacity: 0.9;
+  transform: scale(0.9);
+}
 .main-nav a.active {
-  background: var(--primary);
+  background: var(--accent);
+  border-radius: 10px;
   color: #fff;
+}
+.main-nav a.active {
+  border-bottom-left-radius: 0;
+  border-top-right-radius: 0;
 }
 
 /* ===== Footer ===== */
