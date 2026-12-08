@@ -19,17 +19,19 @@
 }
 
 .cards-scroller::-webkit-scrollbar {
-  height: 10px;
+  height: 5px;
 }
 
 .cards-scroller::-webkit-scrollbar-track {
-  background: var(--bg-soft);
+  background: var(--border);
   border-radius: 10px;
 }
 
 .cards-scroller::-webkit-scrollbar-thumb {
-  background: var(--primary);
+  background: var(--secondary);
   border-radius: 10px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
 }
 
 /* ===== Anime Card ===== */
