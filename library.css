@@ -1,0 +1,132 @@
+/* ===== Intro ===== */
+.library-intro {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.library-intro h1 {
+  font-size: clamp(2rem, 6vw, 3rem);
+}
+
+/* ===== Scrollable Cards Section ===== */
+.cards-scroller {
+  display: flex;
+  gap: 1.25rem;
+  overflow-x: auto;
+  padding: 1rem 0.5rem 1.5rem;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.cards-scroller::-webkit-scrollbar {
+  height: 10px;
+}
+
+.cards-scroller::-webkit-scrollbar-track {
+  background: var(--bg-soft);
+  border-radius: 10px;
+}
+
+.cards-scroller::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: 10px;
+}
+
+/* ===== Anime Card ===== */
+.anime-card {
+  position: relative;
+  flex: 0 0 85%;
+  max-width: 340px;
+  scroll-snap-align: center;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2.5rem 1.25rem 1.25rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  transition:
+    transform 0.25s,
+    border-color 0.25s;
+}
+
+.anime-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--secondary);
+}
+
+.anime-card.featured {
+  border: 2px solid var(--accent);
+  box-shadow: 0 0 25px rgba(244, 114, 182, 0.35);
+}
+
+.rank {
+  position: absolute;
+  top: -14px;
+  left: 1.25rem;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.3rem;
+  padding: 0.2rem 1rem;
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+}
+
+.anime-card h2 {
+  color: var(--secondary);
+  font-size: 1.5rem;
+}
+
+.description {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.details {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.75rem;
+  background: rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.details strong {
+  color: var(--accent);
+}
+
+.genre {
+  margin-top: auto;
+  font-size: 0.9rem;
+}
+
+.genre strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: var(--accent);
+}
+
+.genre span {
+  display: inline-block;
+  margin: 0 0.25rem 0.35rem 0;
+  padding: 0.2rem 0.65rem;
+  background: rgba(34, 211, 238, 0.15);
+  border: 1px solid var(--secondary);
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+/* ===== Responsive ===== */
+@media (min-width: 600px) {
+  .anime-card {
+    flex-basis: 320px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .anime-card {
+    flex-basis: 340px;
+  }
+}
