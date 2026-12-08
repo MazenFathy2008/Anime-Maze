@@ -127,7 +127,24 @@ main{
   font-weight: bold;
   transition: 0.25s;
 }
+.name{
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
 .back-top:hover{
+  transform: scale(0.95);
+}
+
+.insta-img:active{
+  transform: scale(0.8);
+}
+.insta-img{
+  transition: 0.25s;
+  width: 25px;
+}
+.insta-img:hover{
   transform: scale(0.95);
 }
 /* ===== Responsive ===== */
