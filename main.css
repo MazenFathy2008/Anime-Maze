@@ -82,6 +82,8 @@ a {
   background: linear-gradient(90deg, #fce7f3, #ede9fe, #dbeafe);
   border-bottom: 2px solid var(--primary);
   box-shadow: var(--shadow);
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
 }
 
 .logo {
