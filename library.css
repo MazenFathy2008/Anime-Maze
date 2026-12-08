@@ -62,16 +62,16 @@
 }
 
 .rank {
-  position: absolute;
+  width: 100%;
   top: -14px;
-  left: 1.25rem;
-  background: linear-gradient(135deg, var(--primary), var(--accent));
+  left: 0;
+  background:  var(--accent);
   color: #fff;
   font-weight: 800;
   font-size: 1.3rem;
   padding: 0.2rem 1rem;
-  border-radius: 999px;
   box-shadow: var(--shadow);
+  border-radius: 10px;
 }
 
 .anime-card h2 {
